@@ -3,7 +3,7 @@ Path of Exile 1 &amp; 2 addon app — Market prices, Live Item Filters, Map Roll
 
 ## [⬇️ Download Latest Release](https://github.com/MMOGamingGuy/PoE_Plus/releases/latest)
 
-<img width="2994" height="1929" alt="image" src="https://github.com/user-attachments/assets/a814b825-107d-44ad-a108-269332fc758f" />
+<img width="3105" height="2100" alt="image" src="https://github.com/user-attachments/assets/56ca3c15-cd19-49cc-9eb3-98a20bddf9f0" />
 
 <img width="1968" height="1641" alt="image" src="https://github.com/user-attachments/assets/6ae9852c-a10f-43cd-a26f-b9c0253ba18e" />
 
